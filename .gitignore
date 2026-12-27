@@ -1,0 +1,7 @@
+# 로컬 데이터와 학습 산출물은 Git 이력에서 제외한다.
+/data/raw/
+/data/processed/
+/data/synthetic/
+/data/augmented/
+/research/**/checkpoints/
+/research/**/outputs/
